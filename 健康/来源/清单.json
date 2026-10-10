@@ -1,0 +1,652 @@
+{
+  "schema": 1,
+  "sources": [
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/0021002197119319.pdf",
+      "category": "病历历史资料",
+      "name": "0021002197119319.pdf",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/c7010a4cfcfb022e.pdf",
+      "sha256": "c7010a4cfcfb022ec0ec058768622f09bc1c1f3473791cd6890a020e75fa08f8",
+      "bytes": 1512593
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/01-健康日志.md",
+      "category": "病历历史资料",
+      "name": "01-健康日志.md",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/e3b0c44298fc1c14.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/02-医疗报告.md",
+      "category": "病历历史资料",
+      "name": "02-医疗报告.md",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/5ffb943a29ffb7e8.md",
+      "sha256": "5ffb943a29ffb7e8ff47a0eee801362b27f6217f176d3abce520caa12fb30015",
+      "bytes": 39
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/2025-多学科会诊.md",
+      "category": "病历历史资料",
+      "name": "2025-多学科会诊.md",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/65049131c1200fb1.md",
+      "sha256": "65049131c1200fb154b461cc5cf2d141f25407a7f95f3c76b3020a5f67dffceb",
+      "bytes": 1456
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/2025-颈椎.md",
+      "category": "病历历史资料",
+      "name": "2025-颈椎.md",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/f71957f0e7805b6b.md",
+      "sha256": "f71957f0e7805b6bfbe2ba20d0f637ddf83424b18463f54bb468fff3cc339337",
+      "bytes": 1136
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/2025_多部位医疗建议.md",
+      "category": "病历历史资料",
+      "name": "2025_多部位医疗建议.md",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/3a693cbee5e6c992.md",
+      "sha256": "3a693cbee5e6c9923ad7bfbb13603b08992f3dc855ef0db1a0bf4375660dff5f",
+      "bytes": 2797
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/2025_年度体检.md",
+      "category": "病历历史资料",
+      "name": "2025_年度体检.md",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/8823cf7d7cfafb89.md",
+      "sha256": "8823cf7d7cfafb892f5d0af2ded9eb8d7aa4f240759ea6805edcc5389c06e483",
+      "bytes": 1693
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/2026_深度体检方案.md",
+      "category": "病历历史资料",
+      "name": "2026_深度体检方案.md",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/87cd7d6e4c45f862.md",
+      "sha256": "87cd7d6e4c45f862ab9f290665f8844207c49eb58104fcc4e72bc6cc5418269b",
+      "bytes": 5837
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/2026体检.pdf",
+      "category": "病历历史资料",
+      "name": "2026体检.pdf",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/3d99bfc744697da2.pdf",
+      "sha256": "3d99bfc744697da2b6f5ff65a1cd5a959cf728a5a14db4c6b759b533830d0e1b",
+      "bytes": 2930278
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/2026体检报告.md",
+      "category": "病历历史资料",
+      "name": "2026体检报告.md",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/f746f34fa4e99c7e.md",
+      "sha256": "f746f34fa4e99c7eefc81cd51e4a96b16410498742e92ec571422dee08ca0e68",
+      "bytes": 82
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/2026年肝癌报告.pdf",
+      "category": "病历历史资料",
+      "name": "2026年肝癌报告.pdf",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/d3ea594dac6dcbc8.pdf",
+      "sha256": "d3ea594dac6dcbc89579e3f1df89acc6a8dd252ff0067e150cded9ee0c0e8fb7",
+      "bytes": 3200205
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/45岁男性多系统复杂病史：定制化年度深度体检方案.pdf",
+      "category": "病历历史资料",
+      "name": "45岁男性多系统复杂病史：定制化年度深度体检方案.pdf",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/72d3be48d264c183.pdf",
+      "sha256": "72d3be48d264c18300588e249e1df16efd462c4939741790a84c1e177aa96a61",
+      "bytes": 655841
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/FibroScan_福波看_2026-06-09.md",
+      "category": "病历历史资料",
+      "name": "FibroScan_福波看_2026-06-09.md",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/81c86bdb5ed6f4a7.md",
+      "sha256": "81c86bdb5ed6f4a7564c8c109ab0ecc51a75d423c50f273ac83de9f27e2e47b2",
+      "bytes": 2011
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/FibroScan_福波看_2026-06-09.pdf",
+      "category": "病历历史资料",
+      "name": "FibroScan_福波看_2026-06-09.pdf",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/4d5ad27c663ced75.pdf",
+      "sha256": "4d5ad27c663ced75bef4bad9a8f6f0f49a7487b4be333fe4d1826c08f237ed58",
+      "bytes": 1174026
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/_健康小结-2026-06-18.md",
+      "category": "病历历史资料",
+      "name": "_健康小结-2026-06-18.md",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/ce1f37f2a68dca33.md",
+      "sha256": "ce1f37f2a68dca339f412af7938489aaa39635dffa04157147097001d3c89445",
+      "bytes": 7351
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/_健康小结-2026-07-02.md",
+      "category": "病历历史资料",
+      "name": "_健康小结-2026-07-02.md",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/ecd7f9f71a31e6be.md",
+      "sha256": "ecd7f9f71a31e6be7c9a0807f805eaa0cc75b3938e70c2b2dd9506248a11419f",
+      "bytes": 2506
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/体检报告 2021.md",
+      "category": "病历历史资料",
+      "name": "体检报告 2021.md",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/a7c36ba47eace69b.md",
+      "sha256": "a7c36ba47eace69befcc74424e950d2246c5d8ef7cb5c18d18f0aed150d85eb1",
+      "bytes": 52
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/体检报告 2023.md",
+      "category": "病历历史资料",
+      "name": "体检报告 2023.md",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/42ed7b1e12586621.md",
+      "sha256": "42ed7b1e125866213df68b227888d35f2f428cc4ce636ae2e8dce5d38251bc88",
+      "bytes": 25
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/体检报告-2019.md",
+      "category": "病历历史资料",
+      "name": "体检报告-2019.md",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/5aa829a9062f636a.md",
+      "sha256": "5aa829a9062f636a0fa638fe9e387231e395e1efbe015c76fb189a58edd219d9",
+      "bytes": 34
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/体检报告-2025.md",
+      "category": "病历历史资料",
+      "name": "体检报告-2025.md",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/80ad5bbbe07dc781.md",
+      "sha256": "80ad5bbbe07dc781697e26b109a7e8004f9e4e7783287775587f632440b2236e",
+      "bytes": 56
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/体检报告2019.md",
+      "category": "病历历史资料",
+      "name": "体检报告2019.md",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/5aa829a9062f636a.md",
+      "sha256": "5aa829a9062f636a0fa638fe9e387231e395e1efbe015c76fb189a58edd219d9",
+      "bytes": 34
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/健康日志.md",
+      "category": "病历历史资料",
+      "name": "健康日志.md",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/186f306c0ac12182.md",
+      "sha256": "186f306c0ac1218261f2a9e4b46059009c8aeaff8fb34637e080538f3eec0812",
+      "bytes": 2207
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/工位调整完整方案-2026-07-04.md",
+      "category": "病历历史资料",
+      "name": "工位调整完整方案-2026-07-04.md",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/7e146092d1975e40.md",
+      "sha256": "7e146092d1975e40ba00c74ba01fe6fd43983459b9d9af1dc09b510ccbe3d790",
+      "bytes": 8421
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/左手小拇指抖综合诊断 1.pdf",
+      "category": "病历历史资料",
+      "name": "左手小拇指抖综合诊断 1.pdf",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/60fde2f399cfbd57.pdf",
+      "sha256": "60fde2f399cfbd57b4e58e5d64dbf86522322d99827553cbbbaaec402631e4d9",
+      "bytes": 541451
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/左手小拇指抖综合诊断.pdf",
+      "category": "病历历史资料",
+      "name": "左手小拇指抖综合诊断.pdf",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/60fde2f399cfbd57.pdf",
+      "sha256": "60fde2f399cfbd57b4e58e5d64dbf86522322d99827553cbbbaaec402631e4d9",
+      "bytes": 541451
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/康复打卡v4 白色.pdf",
+      "category": "病历历史资料",
+      "name": "康复打卡v4 白色.pdf",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/b47b26e5a237eb83.pdf",
+      "sha256": "b47b26e5a237eb832dec1b0a49fa8e332893c722eeff58ad5accd63dfc3df10a",
+      "bytes": 602399
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/替尔泊肽最新进展_2026-05-22.md",
+      "category": "病历历史资料",
+      "name": "替尔泊肽最新进展_2026-05-22.md",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/1f43634a8a38952e.md",
+      "sha256": "1f43634a8a38952ea95f3572a0c29ccfdae34d03ffd764acc37c8d1e15813973",
+      "bytes": 5708
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/消化系统与肝脏诊断报告_裴乐.md",
+      "category": "病历历史资料",
+      "name": "消化系统与肝脏诊断报告_裴乐.md",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/ca24159773dc0db0.md",
+      "sha256": "ca24159773dc0db045925efc81137e82a6193550d9d6048e26e7a182c3b3e0d6",
+      "bytes": 20974
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/瑞慈体检报告-裴乐.pdf",
+      "category": "病历历史资料",
+      "name": "瑞慈体检报告-裴乐.pdf",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/17dd042d8590ab6f.pdf",
+      "sha256": "17dd042d8590ab6fd5e1806e9eb666adbaf1ae1fab853c583ef543ff0a4ae739",
+      "bytes": 2338250
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/用药史更正_奥美拉唑_2026-09-08.md",
+      "category": "病历历史资料",
+      "name": "用药史更正_奥美拉唑_2026-09-08.md",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/912d4bd7637d1e6e.md",
+      "sha256": "912d4bd7637d1e6e6df8f2043485f92f537c0543603edd7e4f13f7a9813631b9",
+      "bytes": 1069
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/症状记录-2026-07-05.md",
+      "category": "病历历史资料",
+      "name": "症状记录-2026-07-05.md",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/4daa30945bad9adf.md",
+      "sha256": "4daa30945bad9adf1df71bf4bb2d904ed6d4944f176c21e4290e27f2c0475592",
+      "bytes": 2055
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/脊柱病历.md",
+      "category": "病历历史资料",
+      "name": "脊柱病历.md",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/745ee559328e5aab.md",
+      "sha256": "745ee559328e5aab22f44963581088ada5519258bde751b63d48f5b708e3e882",
+      "bytes": 101
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/裴乐 总览.md",
+      "category": "病历历史资料",
+      "name": "裴乐 总览.md",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/ec9adf19243c448e.md",
+      "sha256": "ec9adf19243c448ebd04a04143ef84f537c23476aa7467a92896c2c4609328b5",
+      "bytes": 1884
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/裴乐_体检报告_2021-07-30_122107303155.pdf",
+      "category": "病历历史资料",
+      "name": "裴乐_体检报告_2021-07-30_122107303155.pdf",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/85b8456576ea42c3.pdf",
+      "sha256": "85b8456576ea42c33303e2be3869d7aa91da9212b09c004138f1f79db4ea7ad1",
+      "bytes": 3038996
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/裴乐_体检报告_2025-04-02_0681202504023036.pdf",
+      "category": "病历历史资料",
+      "name": "裴乐_体检报告_2025-04-02_0681202504023036.pdf",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/a6be65443d551def.pdf",
+      "sha256": "a6be65443d551def4c5480267b188f7984017db2eb07b85458165be8ebcdb40b",
+      "bytes": 2466444
+    },
+    {
+      "source": "/Users/king/Library/Mobile Documents/iCloud~md~obsidian/Documents/King/健康病历/裴乐_运动系统骨科全面诊断报告.md",
+      "category": "病历历史资料",
+      "name": "裴乐_运动系统骨科全面诊断报告.md",
+      "kind": "历史笔记或原件；AI解释不作为医嘱",
+      "stored": "健康/来源/病历历史资料/c353d256aa2da179.md",
+      "sha256": "c353d256aa2da179835b1ce684ef419e5d762193a741e75474ef168ca7829849",
+      "bytes": 37628
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/data/medical-reports/1625a0136cb8142b.pdf",
+      "category": "检查原件",
+      "name": "2026代谢营养27项基因报告_1625a0136cb8142b.pdf",
+      "kind": "原始检查报告",
+      "date": "2026-06-22",
+      "stored": "健康/来源/检查原件/1625a0136cb8142b.pdf",
+      "sha256": "1625a0136cb8142bc37cd65c1559edca1e80c70545be6f05503a7ead952bc9a9",
+      "bytes": 8877191
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/data/medical-reports/bbc7a05b9fc66178.pdf",
+      "category": "检查原件",
+      "name": "2026心脑血管基因报告_bbc7a05b9fc66178.pdf",
+      "kind": "原始检查报告",
+      "date": "2026-06-17",
+      "stored": "健康/来源/检查原件/bbc7a05b9fc66178.pdf",
+      "sha256": "bbc7a05b9fc66178aa01557f827e735a1e62f76b61fa17e9468d8d6221911205",
+      "bytes": 3867622
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/data/medical-reports/4d5ad27c663ced75.pdf",
+      "category": "检查原件",
+      "name": "2026 FibroScan肝脏弹性检查_4d5ad27c663ced75.pdf",
+      "kind": "原始检查报告",
+      "date": "2026-06-09",
+      "stored": "健康/来源/病历历史资料/4d5ad27c663ced75.pdf",
+      "sha256": "4d5ad27c663ced75bef4bad9a8f6f0f49a7487b4be333fe4d1826c08f237ed58",
+      "bytes": 1174026
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/data/medical-reports/3d99bfc744697da2.pdf",
+      "category": "检查原件",
+      "name": "2026爱康综合体检A_3d99bfc744697da2.pdf",
+      "kind": "原始检查报告",
+      "date": "2026-06-09",
+      "stored": "健康/来源/病历历史资料/3d99bfc744697da2.pdf",
+      "sha256": "3d99bfc744697da2b6f5ff65a1cd5a959cf728a5a14db4c6b759b533830d0e1b",
+      "bytes": 2930278
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/data/medical-reports/fa30a76035cf4ab8.pdf",
+      "category": "检查原件",
+      "name": "2026爱康综合体检B_fa30a76035cf4ab8.pdf",
+      "kind": "原始检查报告",
+      "date": "2026-06-09",
+      "stored": "健康/来源/检查原件/fa30a76035cf4ab8.pdf",
+      "sha256": "fa30a76035cf4ab830d7a8f4c5615438bb30a463afd54c5ffd5c0d9abb85ff60",
+      "bytes": 2930092
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/data/medical-reports/35fe7f4f945d4c94.pdf",
+      "category": "检查原件",
+      "name": "2026视网膜健康评估_35fe7f4f945d4c94.pdf",
+      "kind": "原始检查报告",
+      "date": "2026-06-09",
+      "stored": "健康/来源/检查原件/35fe7f4f945d4c94.pdf",
+      "sha256": "35fe7f4f945d4c948425c5bc2ad6ee2f291078d0286c4f53e1a832ad9cfffc0d",
+      "bytes": 7123248
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/data/medical-reports/e82bde0faf428b21.pdf",
+      "category": "检查原件",
+      "name": "2026颈椎专项体检（爱康）_e82bde0faf428b21.pdf",
+      "kind": "原始检查报告",
+      "date": "2026-05-07",
+      "stored": "健康/来源/检查原件/e82bde0faf428b21.pdf",
+      "sha256": "e82bde0faf428b21f394d001faa86e206be1ce639df2154c2107a8d762d4bf44",
+      "bytes": 848293
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/data/medical-reports/de4a61c79c7f94c8.jpg",
+      "category": "检查原件",
+      "name": "2026左踝MRI报告_de4a61c79c7f94c8.jpg",
+      "kind": "原始检查报告",
+      "date": "2026-04-21",
+      "stored": "健康/来源/检查原件/de4a61c79c7f94c8.jpg",
+      "sha256": "de4a61c79c7f94c881cc50b1cac98e55dfec60395f5e08007b98ca3f58098ce3",
+      "bytes": 181875
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/data/medical-reports/d3ea594dac6dcbc8.pdf",
+      "category": "检查原件",
+      "name": "2026肝癌风险专项报告A_d3ea594dac6dcbc8.pdf",
+      "kind": "原始检查报告",
+      "date": "2026",
+      "stored": "健康/来源/病历历史资料/d3ea594dac6dcbc8.pdf",
+      "sha256": "d3ea594dac6dcbc89579e3f1df89acc6a8dd252ff0067e150cded9ee0c0e8fb7",
+      "bytes": 3200205
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/data/medical-reports/fb2e22c4c45d2b76.pdf",
+      "category": "检查原件",
+      "name": "2026肝癌风险专项报告B_fb2e22c4c45d2b76.pdf",
+      "kind": "原始检查报告",
+      "date": "2026",
+      "stored": "健康/来源/检查原件/fb2e22c4c45d2b76.pdf",
+      "sha256": "fb2e22c4c45d2b7653033e26a130b4268c36ff2b9b65983c54720f423b4edd03",
+      "bytes": 3375825
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/data/medical-reports/49162c0ad9a72b98.pdf",
+      "category": "检查原件",
+      "name": "2026维生素D检查_49162c0ad9a72b98.pdf",
+      "kind": "原始检查报告",
+      "date": "2026",
+      "stored": "健康/来源/检查原件/49162c0ad9a72b98.pdf",
+      "sha256": "49162c0ad9a72b98a28091c3ac80c42eba2746529b9aeb9d46ab574c80d5690a",
+      "bytes": 791171
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/data/medical-reports/c9c268766e192c73.pdf",
+      "category": "检查原件",
+      "name": "2026心电图_c9c268766e192c73.pdf",
+      "kind": "原始检查报告",
+      "date": "2026",
+      "stored": "健康/来源/检查原件/c9c268766e192c73.pdf",
+      "sha256": "c9c268766e192c7346a2b20bbc7e43efee97ba83d35ec5031be8a14f03583227",
+      "bytes": 547339
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/data/medical-reports/39bac79b9620dbf3.jpg",
+      "category": "检查原件",
+      "name": "2025头颅MRI报告_39bac79b9620dbf3.jpg",
+      "kind": "原始检查报告",
+      "date": "2025-12-22",
+      "stored": "健康/来源/检查原件/39bac79b9620dbf3.jpg",
+      "sha256": "39bac79b9620dbf345d05ed535a3c5f5dc3086fc09278f14eb7f4faa16725eb1",
+      "bytes": 213726
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/data/medical-reports/a904ea482ea87cf4.jpg",
+      "category": "检查原件",
+      "name": "2025神经肌电图_a904ea482ea87cf4.jpg",
+      "kind": "原始检查报告；日期以图片原件纠正旧索引",
+      "date": "2025-12-18",
+      "stored": "健康/来源/检查原件/a904ea482ea87cf4.jpg",
+      "sha256": "a904ea482ea87cf488a3510eadcbd087ae1b1f70cf033a85305b326b664a7d1b",
+      "bytes": 208979
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/data/medical-reports/914230975f2cb861.jpg",
+      "category": "检查原件",
+      "name": "2025颈椎MRI报告_914230975f2cb861.jpg",
+      "kind": "原始检查报告",
+      "date": "2025-12-09",
+      "stored": "健康/来源/检查原件/914230975f2cb861.jpg",
+      "sha256": "914230975f2cb86173a745178a045299daa7e963ad332fd4e5a5fbdab7b85e39",
+      "bytes": 291601
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/data/medical-reports/7356c3c4d54e6b79.jpg",
+      "category": "检查原件",
+      "name": "2025胸椎MRI报告_7356c3c4d54e6b79.jpg",
+      "kind": "原始检查报告",
+      "date": "2025-12-09",
+      "stored": "健康/来源/检查原件/7356c3c4d54e6b79.jpg",
+      "sha256": "7356c3c4d54e6b79f9ffa8c1fb664d9ce0df165e8c944eca60d0e5107ca8b4ba",
+      "bytes": 229692
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/data/medical-reports/15a3bc92f5b24492.jpg",
+      "category": "检查原件",
+      "name": "2025腰椎MRI报告_15a3bc92f5b24492.jpg",
+      "kind": "原始检查报告",
+      "date": "2025-12-09",
+      "stored": "健康/来源/检查原件/15a3bc92f5b24492.jpg",
+      "sha256": "15a3bc92f5b24492bd7f86dea9830329f4b3ce1c7b06d5c1c5e69f42166ba519",
+      "bytes": 298482
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/data/medical-reports/bbf34f3f2b771445.pdf",
+      "category": "检查原件",
+      "name": "2025综合体检补充报告_bbf34f3f2b771445.pdf",
+      "kind": "原始检查报告",
+      "date": "2025-04-02",
+      "stored": "健康/来源/检查原件/bbf34f3f2b771445.pdf",
+      "sha256": "bbf34f3f2b7714455bdfa66027c5339f88e6220789142366c7a126627dc51fc1",
+      "bytes": 454565
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/data/medical-reports/a6be65443d551def.pdf",
+      "category": "检查原件",
+      "name": "2025综合体检主报告_a6be65443d551def.pdf",
+      "kind": "原始检查报告",
+      "date": "2025-04-02",
+      "stored": "健康/来源/病历历史资料/a6be65443d551def.pdf",
+      "sha256": "a6be65443d551def4c5480267b188f7984017db2eb07b85458165be8ebcdb40b",
+      "bytes": 2466444
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/data/medical-reports/eca70fb29c40569e.pdf",
+      "category": "检查原件",
+      "name": "颈椎MRI对比图_eca70fb29c40569e.pdf",
+      "kind": "原始检查报告",
+      "date": "2025",
+      "stored": "健康/来源/检查原件/eca70fb29c40569e.pdf",
+      "sha256": "eca70fb29c40569ed103603aa2efbf0b75f58be1e740ae3de1cf5cd710ddc497",
+      "bytes": 663728
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/data/medical-reports/c1236518f1cdf6b7.jpg",
+      "category": "检查原件",
+      "name": "2024左膝MRI报告_c1236518f1cdf6b7.jpg",
+      "kind": "原始检查报告",
+      "date": "2024-06-26",
+      "stored": "健康/来源/检查原件/c1236518f1cdf6b7.jpg",
+      "sha256": "c1236518f1cdf6b76f9ed4954076815bf2039b28f8ad503da8f76806c1487285",
+      "bytes": 255722
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/data/medical-reports/1a9f7d6e047b1540.pdf",
+      "category": "检查原件",
+      "name": "2023视网膜健康评估_1a9f7d6e047b1540.pdf",
+      "kind": "原始检查报告",
+      "date": "2023-10-16",
+      "stored": "健康/来源/检查原件/1a9f7d6e047b1540.pdf",
+      "sha256": "1a9f7d6e047b1540543c4317119427f8774dd3fdeb51245437c308af761a3269",
+      "bytes": 7130752
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/data/medical-reports/85b8456576ea42c3.pdf",
+      "category": "检查原件",
+      "name": "2021综合体检_85b8456576ea42c3.pdf",
+      "kind": "原始检查报告",
+      "date": "2021-07-30",
+      "stored": "健康/来源/病历历史资料/85b8456576ea42c3.pdf",
+      "sha256": "85b8456576ea42c33303e2be3869d7aa91da9212b09c004138f1f79db4ea7ad1",
+      "bytes": 3038996
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/data/medical-reports/17dd042d8590ab6f.pdf",
+      "category": "检查原件",
+      "name": "2019瑞慈综合体检_17dd042d8590ab6f.pdf",
+      "kind": "原始检查报告",
+      "date": "2019-01-25",
+      "stored": "健康/来源/病历历史资料/17dd042d8590ab6f.pdf",
+      "sha256": "17dd042d8590ab6fd5e1806e9eb666adbaf1ae1fab853c583ef543ff0a4ae739",
+      "bytes": 2338250
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/原项目_健康日志以及更新/附件原件_本机找回/019dae81-8a16-72a9-9aa4-b235a5dfb41e__WHOOP ECG REPORT - 2026-04-21 at 13:11:34 CST.pdf",
+      "category": "补充原件",
+      "name": "019dae81-8a16-72a9-9aa4-b235a5dfb41e__WHOOP ECG REPORT - 2026-04-21 at 13:11:34 CST.pdf",
+      "kind": "已核对个人来源；待完整解读",
+      "stored": "健康/来源/补充原件/a01c133566de2c25.pdf",
+      "sha256": "a01c133566de2c25e9546a047c4291f53ba678dc20a87f492aee44223c874947",
+      "bytes": 3731044
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/原项目_健康日志以及更新/附件原件_本机找回/59b4dcbb-1943-4a35-8c31-477060563c47__人细胞角蛋白2026.pdf",
+      "category": "补充原件",
+      "name": "59b4dcbb-1943-4a35-8c31-477060563c47__人细胞角蛋白2026.pdf",
+      "kind": "已核对个人来源；待完整解读",
+      "stored": "健康/来源/补充原件/5e167760326a950e.pdf",
+      "sha256": "5e167760326a950e55ef542e0d17dfb54f59d39c96b88ef4e39767e610818506",
+      "bytes": 871484
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/原项目_健康日志以及更新/附件原件_本机找回/e557c5a2-febb-4d77-8125-5a38ffa062b0__5894339_NFJY.pdf",
+      "category": "补充原件",
+      "name": "e557c5a2-febb-4d77-8125-5a38ffa062b0__5894339_NFJY.pdf",
+      "kind": "已核对个人来源；待完整解读",
+      "stored": "健康/来源/补充原件/49649519608b25ea.pdf",
+      "sha256": "49649519608b25ea9e2b7295004873e7d4867a2fe7e3c9da00d5fa868c4d7e7b",
+      "bytes": 3409038
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/原项目_健康日志以及更新/附件原件_本机找回/0cf4a4a6-828a-4826-bc5b-9d1f35cc1a6a__5894339_NFJY.pdf",
+      "category": "补充原件",
+      "name": "0cf4a4a6-828a-4826-bc5b-9d1f35cc1a6a__5894339_NFJY.pdf",
+      "kind": "已核对个人来源；待完整解读",
+      "stored": "健康/来源/补充原件/49649519608b25ea.pdf",
+      "sha256": "49649519608b25ea9e2b7295004873e7d4867a2fe7e3c9da00d5fa868c4d7e7b",
+      "bytes": 3409038
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/原项目_健康日志以及更新/附件原件_本机找回/019dc06b-00fc-70e3-ae61-8b087ec83e8d__肝癌风险报告.pdf",
+      "category": "补充原件",
+      "name": "019dc06b-00fc-70e3-ae61-8b087ec83e8d__肝癌风险报告.pdf",
+      "kind": "已核对个人来源；待完整解读",
+      "stored": "健康/来源/检查原件/fb2e22c4c45d2b76.pdf",
+      "sha256": "fb2e22c4c45d2b7653033e26a130b4268c36ff2b9b65983c54720f423b4edd03",
+      "bytes": 3375825
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/reports/latest.json",
+      "category": "WHOOP历史",
+      "name": "latest.json",
+      "kind": "历史API数据，不代表当前状态",
+      "stored": "健康/来源/WHOOP历史/71b6e957ec40977f.json",
+      "sha256": "71b6e957ec40977fea38c196160c2ad0941b127aa66bd6c38178774eb643a831",
+      "bytes": 265585
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/reports/latest.md",
+      "category": "WHOOP历史",
+      "name": "latest.md",
+      "kind": "历史API数据，不代表当前状态",
+      "stored": "健康/来源/WHOOP历史/e518a6e35a7acb4f.md",
+      "sha256": "e518a6e35a7acb4fb4c58f6d02891cc71b80a7560095db0ed6b904022391aa8f",
+      "bytes": 624
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/reports/2026-05-WHOOP睡眠月报.md",
+      "category": "WHOOP历史",
+      "name": "2026-05-WHOOP睡眠月报.md",
+      "kind": "历史API数据，不代表当前状态",
+      "stored": "健康/来源/WHOOP历史/12a21ac690be6dc3.md",
+      "sha256": "12a21ac690be6dc355cf11585d41cbbdb682adc56dfb09338c9263e37cc67fa4",
+      "bytes": 4903
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/WHOOP健康镜/reports/2026-05-WHOOP综合月报.md",
+      "category": "WHOOP历史",
+      "name": "2026-05-WHOOP综合月报.md",
+      "kind": "历史API数据，不代表当前状态",
+      "stored": "健康/来源/WHOOP历史/12a3e5d45f7d0545.md",
+      "sha256": "12a3e5d45f7d0545b95b62e8afdb51c216b5fc04cbde2a9b38b4afd5a88a1ac2",
+      "bytes": 5318
+    }
+  ],
+  "uniqueFiles": 59,
+  "problems": []
+}
