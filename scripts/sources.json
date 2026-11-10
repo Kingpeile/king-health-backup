@@ -439,6 +439,13 @@
       "category": "WHOOP历史",
       "name": "2026-05-WHOOP综合月报.md",
       "kind": "历史API数据，不代表当前状态"
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/output/pdf/2026-11-07/裴乐_爱康体检加项清单.pdf",
+      "category": "体检计划",
+      "name": "裴乐_爱康体检加项清单.pdf",
+      "kind": "本人要求生成的最终加项计划；不是检查结果或已执行医嘱",
+      "date": "2026-11-07"
     }
   ]
 }

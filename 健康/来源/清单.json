@@ -645,8 +645,18 @@
       "stored": "健康/来源/WHOOP历史/12a3e5d45f7d0545.md",
       "sha256": "12a3e5d45f7d0545b95b62e8afdb51c216b5fc04cbde2a9b38b4afd5a88a1ac2",
       "bytes": 5318
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/output/pdf/2026-11-07/裴乐_爱康体检加项清单.pdf",
+      "category": "体检计划",
+      "name": "裴乐_爱康体检加项清单.pdf",
+      "kind": "本人要求生成的最终加项计划；不是检查结果或已执行医嘱",
+      "date": "2026-11-07",
+      "stored": "健康/来源/体检计划/0a965370ef284d85.pdf",
+      "sha256": "0a965370ef284d852072e6cf79a85d42cf96b95f5c372c6277829ca8ca1724f5",
+      "bytes": 26419
     }
   ],
-  "uniqueFiles": 59,
+  "uniqueFiles": 60,
   "problems": []
 }
