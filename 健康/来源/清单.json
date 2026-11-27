@@ -655,8 +655,18 @@
       "stored": "健康/来源/体检计划/0a965370ef284d85.pdf",
       "sha256": "0a965370ef284d852072e6cf79a85d42cf96b95f5c372c6277829ca8ca1724f5",
       "bytes": 26419
+    },
+    {
+      "source": "/Users/king/Documents/Codex/Claude项目复刻/01_项目/健康/output/pdf/2026-05-07/上海爱康君安_颈椎磁共振_11月27日收件.pdf",
+      "category": "检查原件",
+      "name": "上海爱康君安_颈椎磁共振_11月27日收件.pdf",
+      "kind": "本人颈椎MRI，2026-11-27收到的同次检查导出版，第6页影像所见与既存版本一致",
+      "date": "2026-05-07",
+      "stored": "健康/来源/检查原件/8691ca0198c4e86b.pdf",
+      "sha256": "8691ca0198c4e86b1d5e6ccbabe675ddb8a8a12a32b1dcbd9c415b525641a25e",
+      "bytes": 848285
     }
   ],
-  "uniqueFiles": 60,
+  "uniqueFiles": 61,
   "problems": []
 }
